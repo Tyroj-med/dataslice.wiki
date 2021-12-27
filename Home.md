@@ -23,3 +23,5 @@ df <- rbind(df, data.frame(riñonera_nombres, riñonera_precios))
 df
 
 print(paste("Paste:", page_result))
+
+## Did not found the way to delete this 
